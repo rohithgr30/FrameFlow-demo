@@ -491,3 +491,200 @@ footer {
     min-width: 48px;
   }
 }
+
+/* FrameFlow dashboard layout fixes */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 35px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.content-section {
+  margin-top: 35px;
+}
+
+.stat-card {
+  min-width: 0;
+  padding: 20px;
+}
+
+.stat-card span {
+  color: #aab4bf;
+  font-size: 13px;
+}
+
+.stat-card h2 {
+  margin: 20px 0 8px;
+}
+
+.stat-card small {
+  color: #8794a0;
+  font-size: 12px;
+}
+
+.project-card {
+  padding: 20px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.project-card:hover {
+  border-color: #d7a85d;
+  transform: translateY(-2px);
+}
+
+.project-card-top,
+.project-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.project-date,
+.project-card-footer {
+  color: #8996a3;
+  font-size: 11px;
+}
+
+.project-card h3 {
+  margin: 18px 0 6px;
+}
+
+.client-name {
+  color: #8996a3;
+  font-size: 12px;
+}
+
+.status-badge {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  text-transform: capitalize;
+  background: #293641;
+  color: #e4b66f;
+}
+
+.status-badge.active {
+  background: #203d32;
+  color: #8dd4aa;
+}
+
+.status-badge.upcoming {
+  background: #443a29;
+  color: #e8c17c;
+}
+
+.status-badge.completed {
+  background: #293641;
+  color: #91b8e8;
+}
+
+.status-badge.on_hold {
+  background: #432a30;
+  color: #ff9999;
+}
+
+.project-progress {
+  margin: 22px 0;
+}
+
+.project-progress small {
+  display: block;
+  color: #8996a3;
+  font-size: 11px;
+  margin-top: 9px;
+}
+
+.project-card-footer {
+  padding-top: 14px;
+  border-top: 1px solid #2a3540;
+}
+
+.primary-button {
+  background: #d7a85d;
+  color: #17212a;
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.error-message {
+  color: #ff9999;
+}
+
+.empty-state {
+  padding: 30px;
+  text-align: center;
+  background: #19222b;
+  border: 1px solid #2a3540;
+  border-radius: 12px;
+}
+
+.empty-state p {
+  color: #8794a0;
+  font-size: 12px;
+}
+
+@media (max-width: 1050px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+}
+.analytics-project-progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 130px;
+}
+
+.analytics-project-progress-track {
+  flex: 1;
+  height: 8px;
+  background: #394653;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.analytics-project-progress-fill {
+  height: 100%;
+  background: #65b982;
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+.analytics-project-progress span {
+  color: #d7a85d;
+  font-weight: 600;
+  min-width: 40px;
+}

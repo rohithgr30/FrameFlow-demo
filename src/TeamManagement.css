@@ -1,0 +1,162 @@
+
+.team-page {
+  padding: 30px;
+  color: #e8edf2;
+  min-height: 100vh;
+}
+
+.team-header {
+  margin-bottom: 28px;
+}
+
+.team-header h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+  color: #ffffff;
+}
+
+.team-header p {
+  color: #9ba8b5;
+  margin: 0;
+}
+
+.team-form-card,
+.team-members-card {
+  background: #1b2632;
+  border: 1px solid #2d3946;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.team-form-card h2,
+.team-members-card h2 {
+  margin: 0 0 20px;
+  font-size: 19px;
+  color: #ffffff;
+}
+
+.team-form-fields {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.team-form-fields input,
+.team-form-fields select {
+  flex: 1;
+  min-width: 180px;
+  padding: 12px;
+  border: 1px solid #3a4653;
+  border-radius: 7px;
+  background: #111a23;
+  color: #ffffff;
+  outline: none;
+}
+
+.team-form-fields button,
+.member-actions button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 7px;
+  background: #d7a85d;
+  color: #151d25;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.team-form-fields button:hover,
+.member-actions button:hover {
+  opacity: 0.85;
+}
+
+.team-form-fields .cancel-button {
+  background: #45515e;
+  color: #ffffff;
+}
+
+.team-message {
+  margin-top: 15px;
+  color: #d7a85d;
+}
+
+.team-members-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.team-member-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 16px 0;
+  border-bottom: 1px solid #303c48;
+}
+
+.team-member-row:last-child {
+  border-bottom: none;
+}
+
+.member-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #d7a85d;
+  color: #151d25;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.member-info {
+  flex: 1;
+}
+
+.member-info h3 {
+  margin: 0 0 5px;
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.member-info p {
+  margin: 0;
+  color: #9ba8b5;
+  font-size: 13px;
+}
+
+.owner-label {
+  color: #d7a85d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.member-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.member-actions .delete-button {
+  background: #a94444;
+  color: #ffffff;
+}
+
+@media (max-width: 600px) {
+  .team-page {
+    padding: 18px;
+  }
+
+  .team-form-fields {
+    flex-direction: column;
+  }
+
+  .team-member-row {
+    flex-wrap: wrap;
+  }
+
+  .member-actions {
+    width: 100%;
+    margin-left: 57px;
+  }
+}

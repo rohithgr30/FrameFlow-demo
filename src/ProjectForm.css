@@ -1,0 +1,186 @@
+
+.form-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.72);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.project-form-modal {
+  background: #171b26;
+  color: #f4f5f8;
+  width: 100%;
+  max-width: 850px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border: 1px solid #303748;
+  border-radius: 16px;
+  padding: 26px;
+}
+
+.form-header,
+.form-section-heading,
+.event-card-heading,
+.form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.form-header {
+  margin-bottom: 25px;
+}
+
+.form-header h2,
+.form-section h3 {
+  margin: 0 0 6px;
+}
+
+.form-header p,
+.form-section-heading p {
+  color: #9ca7ba;
+  font-size: 13px;
+  margin: 0;
+}
+
+.close-btn {
+  background: transparent;
+  color: #fff;
+  border: 0;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.form-section {
+  border-top: 1px solid #303748;
+  padding: 22px 0;
+}
+
+.form-section h3 {
+  font-size: 16px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #cbd3e1;
+  font-size: 13px;
+}
+
+.form-grid input,
+.form-grid select {
+  width: 100%;
+  box-sizing: border-box;
+  background: #202635;
+  color: #fff;
+  border: 1px solid #3a4559;
+  border-radius: 8px;
+  padding: 11px 12px;
+  font: inherit;
+  color-scheme: dark;
+}
+
+.form-grid input:focus,
+.form-grid select:focus {
+  outline: 2px solid #8b7cff;
+  border-color: transparent;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.event-card {
+  background: #202635;
+  border: 1px solid #354056;
+  border-radius: 10px;
+  padding: 16px;
+  margin-top: 15px;
+}
+
+.event-card-heading {
+  color: #e4e8f0;
+}
+
+.add-event-btn,
+.remove-event-btn {
+  background: transparent;
+  border: 1px solid #7165df;
+  color: #b4aaff;
+  padding: 8px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.remove-event-btn {
+  border-color: #8c4955;
+  color: #ff9da9;
+  font-size: 12px;
+}
+
+.form-error {
+  background: #46242d;
+  color: #ffb4bf;
+  border: 1px solid #874653;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  margin: 10px 0;
+}
+
+.form-actions {
+  justify-content: flex-end;
+  border-top: 1px solid #303748;
+  padding-top: 20px;
+}
+
+.cancel-btn {
+  background: #293142;
+  color: #fff;
+  border: 1px solid #414c60;
+  border-radius: 8px;
+  padding: 11px 18px;
+  cursor: pointer;
+}
+
+.form-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .form-overlay {
+    padding: 8px;
+  }
+
+  .project-form-modal {
+    padding: 18px;
+    max-height: 95vh;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: auto;
+  }
+
+  .form-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

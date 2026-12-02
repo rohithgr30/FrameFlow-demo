@@ -22,3 +22,20 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# FrameFlow private database
+server/data/*.db
+server/data/*.db-wal
+server/data/*.db-shm
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# SQLite database files
+*.db
+*.db-wal
+*.db-shm
+
+# Local data and backups
+backups/
